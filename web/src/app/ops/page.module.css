@@ -1,0 +1,182 @@
+.shell {
+  display: grid;
+  gap: 16px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.6fr 320px;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background:
+    linear-gradient(135deg, rgba(255, 250, 240, 0.95), rgba(243, 234, 220, 0.9)),
+    radial-gradient(circle at top right, rgba(180, 71, 47, 0.12), transparent 36%);
+}
+
+.title {
+  margin: 4px 0 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1.02;
+}
+
+.copy,
+.emptyNote {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.statusBlock {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 252, 247, 0.9);
+}
+
+.statusBlock strong {
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.4rem;
+}
+
+.good,
+.alert {
+  display: inline-flex;
+  width: fit-content;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.72rem;
+}
+
+.good {
+  color: var(--accent-alt);
+}
+
+.alert {
+  color: var(--accent);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metricCard,
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: color-mix(in oklab, var(--panel) 92%, white);
+}
+
+.metricCard {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+}
+
+.metricCard span {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+}
+
+.metricCard strong {
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.8rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.panel {
+  padding: 16px;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.list div,
+.ruleRow,
+.reviewRow {
+  border: 1px solid color-mix(in oklab, var(--line) 75%, white);
+  border-radius: 14px;
+  background: #fffdf8;
+}
+
+.list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+  padding: 11px 12px;
+}
+
+.list span {
+  color: var(--muted);
+}
+
+.list strong {
+  font-family: var(--font-newsreader), serif;
+}
+
+.ruleList,
+.reviewList {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.ruleRow,
+.reviewRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: start;
+  padding: 12px;
+}
+
+.ruleRow div,
+.reviewRow div {
+  display: grid;
+  gap: 4px;
+}
+
+.ruleRow span,
+.reviewRow span,
+.reviewRow p {
+  color: var(--muted);
+}
+
+.reviewRow p {
+  margin: 0;
+  max-width: 36ch;
+  text-align: right;
+}
+
+@media (max-width: 980px) {
+  .hero,
+  .metrics,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

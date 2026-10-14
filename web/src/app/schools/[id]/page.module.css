@@ -1,0 +1,543 @@
+.shell {
+  display: grid;
+  gap: 20px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(320px, 0.95fr);
+  gap: 22px;
+  padding: 24px 28px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background:
+    radial-gradient(circle at top right, rgba(200, 94, 56, 0.12), transparent 28%),
+    linear-gradient(145deg, rgba(255, 250, 241, 0.98), rgba(244, 233, 216, 0.94));
+}
+
+.heroMain {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+
+.heroTitle {
+  margin: 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.heroCopy,
+.sectionNote,
+.emptyNote {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.heroCopy {
+  font-size: 1rem;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.heroAction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--line) 72%, white);
+  background: color-mix(in oklab, var(--panel) 78%, white);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.heroAction:hover {
+  border-color: color-mix(in oklab, var(--accent) 34%, var(--line));
+  color: var(--accent);
+}
+
+.heroFacts {
+  display: flex;
+  align-items: start;
+}
+
+.heroMetricGrid {
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.programCard {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.98), rgba(250, 246, 238, 0.94));
+}
+
+.programHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 18px;
+}
+
+.programTitle {
+  margin: 2px 0 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.7rem;
+  line-height: 1.04;
+}
+
+.programLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.sectionPanel {
+  display: grid;
+  gap: 14px;
+  padding: 16px 18px;
+  border: 1px solid color-mix(in oklab, var(--line) 75%, white);
+  border-radius: 22px;
+  background: rgba(255, 254, 250, 0.88);
+}
+
+.sectionHeader {
+  display: grid;
+  gap: 4px;
+}
+
+.sectionHeader h3 {
+  margin: 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.35rem;
+  line-height: 1.08;
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.metricCard {
+  display: grid;
+  gap: 6px;
+  padding: 13px 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+.metricCard span,
+.contactCard span,
+.trackHeader span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.metricCard strong,
+.contactCard strong {
+  font-size: 0.98rem;
+  line-height: 1.42;
+  font-weight: 600;
+}
+
+.emptyValue {
+  color: color-mix(in oklab, var(--muted) 72%, white);
+  font-weight: 500;
+}
+
+.proseBlock {
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+.noteRail {
+  display: grid;
+  gap: 10px;
+}
+
+.proseColumn {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  max-width: none;
+}
+
+.admissionsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.subsectionPanel {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  border-radius: 18px;
+  background: #fffdf8;
+}
+
+.subsectionTitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.compactMetricGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.contactCard {
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+.contactCardPrimary {
+  grid-column: span 2;
+}
+
+.contactCardWide {
+  grid-column: 1 / -1;
+}
+
+.inlineLink {
+  color: inherit;
+  text-decoration: none;
+}
+
+.inlineLink:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.trackGrid {
+  display: grid;
+  gap: 18px;
+}
+
+.trackCard {
+  display: grid;
+  gap: 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.trackCard + .trackCard {
+  padding-top: 18px;
+  border-top: 1px solid color-mix(in oklab, var(--line) 68%, white);
+}
+
+.trackHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 12px;
+}
+
+.trackHeader h4 {
+  margin: 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.28rem;
+  line-height: 1.1;
+}
+
+.trackSections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.trackBlock {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  border-radius: 16px;
+  background: rgba(255, 253, 248, 0.74);
+}
+
+.trackBlockTitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.keyValueList {
+  display: grid;
+  gap: 0;
+}
+
+.keyValueItem {
+  display: grid;
+  grid-template-columns: minmax(120px, 150px) minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid color-mix(in oklab, var(--line) 62%, white);
+}
+
+.keyValueItem:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.keyValueItem dt,
+.keyValueItem dd {
+  margin: 0;
+}
+
+.keyValueItem dt {
+  color: var(--muted);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.keyValueItem dd {
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.notePanelWide {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid color-mix(in oklab, var(--line) 70%, white);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(247, 241, 232, 0.72), rgba(255, 252, 246, 0.9));
+}
+
+.notePanelWide span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.notePanelWide p {
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+.prerequisiteRuleGrid {
+  display: grid;
+  gap: 14px;
+}
+
+.prerequisiteRuleCard {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid color-mix(in oklab, var(--line) 70%, white);
+  border-radius: 18px;
+  background: #fffdf8;
+}
+
+.prerequisiteRuleHeader {
+  display: grid;
+  gap: 6px;
+}
+
+.prerequisiteRuleHeader span,
+.prerequisiteBranchLabel {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.prerequisiteRuleHeader strong {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.prerequisiteRuleLead {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: color-mix(in oklab, var(--ink) 72%, white);
+}
+
+.prerequisiteBranches {
+  display: grid;
+  gap: 12px;
+}
+
+.prerequisiteBranchWrap {
+  display: grid;
+  gap: 10px;
+}
+
+.prerequisiteOrDivider {
+  width: fit-content;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--accent) 12%, white);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.prerequisiteBranchCard {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  border-radius: 16px;
+  background: rgba(255, 253, 248, 0.86);
+}
+
+.prerequisitePillRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.prerequisitePill {
+  display: grid;
+  gap: 8px;
+  min-width: 220px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  background: linear-gradient(180deg, rgba(247, 241, 232, 0.72), rgba(255, 252, 246, 0.92));
+}
+
+.prerequisitePillHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.prerequisitePillHeader strong {
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+.prerequisiteInfoDot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--accent) 28%, var(--line));
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: help;
+}
+
+.prerequisiteMetaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.prerequisiteMetaChip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid color-mix(in oklab, var(--line) 64%, white);
+  color: var(--ink);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 1080px) {
+  .hero,
+  .trackSections,
+  .admissionsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroMetricGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .contactGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contactCardPrimary,
+  .contactCardWide {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 860px) {
+  .programHeader {
+    flex-direction: column;
+  }
+
+  .programLinks {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero,
+  .programCard,
+  .sectionPanel,
+  .trackCard {
+    padding: 16px;
+  }
+
+  .heroTitle {
+    font-size: 2.2rem;
+  }
+
+  .heroMetricGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .compactMetricGrid,
+  .contactGrid,
+  .keyValueItem {
+    grid-template-columns: 1fr;
+  }
+
+  .prerequisitePillRow {
+    display: grid;
+  }
+}

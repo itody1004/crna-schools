@@ -1,0 +1,1008 @@
+.shell {
+  display: grid;
+  gap: 18px;
+}
+
+.header,
+.resultsSection {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: color-mix(in oklab, var(--panel) 92%, white);
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) 280px;
+  gap: 20px;
+  padding: 28px 28px 24px;
+  background:
+    linear-gradient(145deg, rgba(255, 250, 241, 0.98), rgba(244, 234, 217, 0.92)),
+    radial-gradient(circle at top right, rgba(34, 101, 110, 0.1), transparent 38%);
+}
+
+.title {
+  margin: 6px 0 0;
+  max-width: 13ch;
+  font-family: var(--font-newsreader), serif;
+  font-size: clamp(2.1rem, 4vw, 3.25rem);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  margin: 14px 0 0;
+  max-width: 58ch;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.headerActions {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.headerStat {
+  display: grid;
+  gap: 4px;
+  padding: 16px 18px;
+  border: 1px solid color-mix(in oklab, var(--line) 85%, white);
+  border-radius: 18px;
+  background: rgba(255, 253, 248, 0.92);
+}
+
+.headerStat span,
+.groupLabel,
+.fieldLabel {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.headerStat strong {
+  font-family: var(--font-newsreader), serif;
+  font-size: 2rem;
+}
+
+.headerLink,
+.primaryLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-weight: 700;
+}
+
+.headerLink {
+  border: 1px solid var(--line);
+  background: rgba(255, 253, 248, 0.92);
+  color: var(--ink);
+}
+
+.primaryLink {
+  color: white;
+  background: linear-gradient(135deg, var(--accent-alt), #2d747f);
+}
+
+.sheetFilterBar {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 240, 0.96), rgba(247, 240, 228, 0.94)),
+    radial-gradient(circle at top right, rgba(34, 101, 110, 0.08), transparent 34%);
+}
+
+.resultsLead,
+.emptyHint,
+.detailSubtitle,
+.detailLine,
+.columnRow span {
+  color: var(--muted);
+}
+
+.tableHeaderControls {
+  display: grid;
+  grid-template-columns: minmax(300px, 1.4fr) auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.headerSearch {
+  display: grid;
+  gap: 8px;
+}
+
+.headerSearch input,
+.filterField input,
+.filterField select,
+.columnPanel input,
+.columnControls select,
+.toolbarActions button {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fffefb;
+  color: var(--ink);
+  padding: 11px 13px;
+  font: inherit;
+}
+
+.tableHeaderMeta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.compactField {
+  display: grid;
+  gap: 8px;
+  min-width: 180px;
+}
+
+.sheetFilterMeta,
+.checkboxTrayMeta {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 11px;
+  background: rgba(255, 251, 244, 0.92);
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.filterField {
+  display: grid;
+  gap: 10px;
+}
+
+.tableHeaderFacetRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filterPopover {
+  position: relative;
+}
+
+.filterPopover summary {
+  list-style: none;
+}
+
+.filterPopover summary::-webkit-details-marker {
+  display: none;
+}
+
+.filterPopoverSummary {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fffdf8;
+  color: var(--ink);
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filterPopoverSummary strong {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.filterPopoverPanel {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 320px;
+  max-width: min(92vw, 760px);
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 82%, white);
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, rgba(255, 253, 248, 0.98), rgba(248, 243, 233, 0.97));
+  box-shadow: 0 18px 40px rgba(44, 30, 21, 0.12);
+}
+
+.filterPopoverWide .filterPopoverPanel {
+  min-width: min(92vw, 720px);
+}
+
+.popoverGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.popoverSection {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  min-width: 0;
+}
+
+.popoverSectionHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+}
+
+.popoverSectionHeader h4 {
+  margin: 4px 0 0;
+  font-size: 1rem;
+}
+
+.popoverSectionMeta {
+  border: 1px solid color-mix(in oklab, var(--line) 84%, white);
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: rgba(255, 250, 243, 0.92);
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.checkboxList {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  max-height: 260px;
+  overflow: auto;
+  padding-right: 2px;
+}
+
+.checkboxItem {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in oklab, var(--line) 86%, white);
+  border-radius: 14px;
+  background: rgba(255, 254, 250, 0.9);
+  cursor: pointer;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.checkboxItem:hover {
+  border-color: color-mix(in oklab, var(--accent-alt) 28%, var(--line));
+  box-shadow: 0 8px 18px rgba(38, 29, 20, 0.06);
+}
+
+.checkboxItem input {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent-alt);
+}
+
+.checkboxItemSelected {
+  border-color: color-mix(in oklab, var(--accent-alt) 34%, var(--line));
+  background: rgba(224, 241, 239, 0.62);
+  box-shadow: inset 0 0 0 1px rgba(34, 101, 110, 0.12);
+}
+
+.checkboxItemDisabled {
+  opacity: 0.56;
+}
+
+.checkboxItemLabel {
+  min-width: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.checkboxItemCount {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.scoreGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.modeButtons {
+  display: grid;
+  gap: 8px;
+}
+
+.modeButton {
+  width: 100%;
+  border: 1px solid color-mix(in oklab, var(--line) 86%, white);
+  border-radius: 14px;
+  background: rgba(255, 254, 250, 0.9);
+  color: var(--ink);
+  padding: 12px 14px;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.modeButton:hover {
+  border-color: color-mix(in oklab, var(--accent-alt) 28%, var(--line));
+  box-shadow: 0 8px 18px rgba(38, 29, 20, 0.06);
+}
+
+.modeButtonActive {
+  border-color: color-mix(in oklab, var(--accent-alt) 34%, var(--line));
+  background: rgba(224, 241, 239, 0.62);
+  box-shadow: inset 0 0 0 1px rgba(34, 101, 110, 0.12);
+}
+
+.secondaryButton {
+  border: 1px solid var(--line) !important;
+  background: #fffdf8 !important;
+  color: var(--ink) !important;
+}
+
+.resultsSection {
+  display: grid;
+  gap: 16px;
+  overflow: hidden;
+  padding: 18px;
+}
+
+.resultsHeader {
+  display: grid;
+  gap: 14px;
+}
+
+.resultsTitle {
+  margin: 4px 0 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.7rem;
+}
+
+.filterChipRow,
+.badgeRow,
+.toolbarActions,
+.detailActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filterChip,
+.badge {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 12px;
+  background: rgba(255, 251, 244, 0.92);
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+.prerequisiteCellValueAlt {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.prerequisiteAltTrigger {
+  border: 0;
+  background: transparent;
+  color: color-mix(in oklab, var(--accent-alt) 88%, #5c4120);
+  padding: 0;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  text-underline-offset: 0.16em;
+  transition: color 120ms ease;
+}
+
+.prerequisiteAltTrigger:hover,
+.prerequisiteAltTrigger:focus-visible {
+  color: color-mix(in oklab, var(--accent-alt) 100%, #402d16);
+  outline: none;
+}
+
+.prerequisiteAltPopover {
+  position: fixed;
+  z-index: 60;
+  width: min(320px, calc(100vw - 24px));
+  display: grid;
+  gap: 12px;
+  padding: 16px 18px 18px;
+  border: 1px solid color-mix(in oklab, var(--line) 74%, white);
+  border-radius: 18px;
+  background:
+    linear-gradient(180deg, rgba(255, 252, 246, 0.99), rgba(249, 244, 236, 0.98)),
+    radial-gradient(circle at top right, rgba(34, 101, 110, 0.08), transparent 42%);
+  box-shadow:
+    0 20px 44px rgba(38, 29, 20, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  color: var(--ink);
+}
+
+.prerequisiteAltPopoverHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.prerequisiteAltPopoverHeader strong {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: color-mix(in oklab, var(--muted) 78%, #3d3125);
+}
+
+.prerequisiteAltPopoverClose {
+  border: 0;
+  background: transparent;
+  color: color-mix(in oklab, var(--muted) 82%, #47372a);
+  padding: 0;
+  font: inherit;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.prerequisiteAltPopover p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+
+.filterChipButton {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 12px;
+  background: rgba(255, 251, 244, 0.92);
+  color: var(--ink);
+  font: inherit;
+}
+
+.filterChipButton span {
+  color: var(--muted);
+}
+
+.resultsTableShell,
+.tableLayout,
+.columnList,
+.detailBody,
+.detailStats {
+  display: grid;
+  gap: 14px;
+}
+
+.resultsTableShell {
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: color-mix(in oklab, var(--panel) 94%, white);
+}
+
+.resultsTableHeader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: start;
+  padding: 18px 18px 16px;
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 82%, white);
+  background:
+    linear-gradient(180deg, rgba(255, 251, 244, 0.96), rgba(248, 242, 232, 0.9)),
+    radial-gradient(circle at top right, rgba(34, 101, 110, 0.06), transparent 40%);
+}
+
+.resultsTableIntro {
+  display: grid;
+  gap: 6px;
+}
+
+.resultsTableTitle {
+  margin: 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.44rem;
+  line-height: 1.04;
+}
+
+.resultsTableSubtitle {
+  margin: 0;
+  max-width: 56ch;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.resultsTableMeta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 2px 0 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.resultsTableMeta span {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.resultsTableActions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+}
+
+.utilityPopover {
+  position: relative;
+}
+
+.utilityPopover summary {
+  list-style: none;
+}
+
+.utilityPopover summary::-webkit-details-marker {
+  display: none;
+}
+
+.utilityPopover summary.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.utilityPopoverDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--accent-alt);
+  box-shadow: 0 0 0 4px rgba(34, 101, 110, 0.1);
+}
+
+.utilityPopoverPanel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 25;
+  min-width: 220px;
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid color-mix(in oklab, var(--line) 82%, white);
+  border-radius: 18px;
+  background:
+    linear-gradient(180deg, rgba(255, 253, 248, 0.98), rgba(248, 243, 233, 0.97));
+  box-shadow: 0 18px 40px rgba(44, 30, 21, 0.12);
+}
+
+.utilityPopoverLabel {
+  margin: 0 2px 2px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.utilityPopoverAction {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  border: 1px solid color-mix(in oklab, var(--line) 84%, white);
+  border-radius: 14px;
+  background: rgba(255, 254, 250, 0.9);
+  color: var(--ink);
+  padding: 11px 12px;
+  font: inherit;
+  font-weight: 600;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease,
+    box-shadow 120ms ease,
+    color 120ms ease;
+}
+
+.utilityPopoverAction:hover:not(:disabled) {
+  border-color: color-mix(in oklab, var(--accent-alt) 28%, var(--line));
+  background: rgba(224, 241, 239, 0.52);
+  box-shadow: 0 8px 18px rgba(38, 29, 20, 0.06);
+}
+
+.utilityPopoverAction:disabled {
+  opacity: 0.46;
+  cursor: not-allowed;
+}
+
+.sheetHeaderDock {
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 82%, white);
+}
+
+.gridHeaderCell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.gridHeaderLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  padding: 0;
+  text-align: left;
+}
+
+.gridHeaderLabel span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gridHeaderSort {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.gridHeaderTrigger {
+  flex: 0 0 auto;
+  border: 1px solid color-mix(in oklab, var(--line) 86%, white);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.96);
+  color: var(--muted);
+  min-width: 34px;
+  padding: 5px 8px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.gridHeaderTriggerActive {
+  border-color: color-mix(in oklab, var(--accent-alt) 34%, var(--line));
+  background: rgba(224, 241, 239, 0.78);
+  color: var(--accent-alt);
+}
+
+.headerPopoverPanel {
+  position: fixed;
+  z-index: 1000;
+  min-width: 320px;
+  max-width: min(92vw, 760px);
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 82%, white);
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, rgba(255, 253, 248, 0.98), rgba(248, 243, 233, 0.97));
+  box-shadow: 0 18px 40px rgba(44, 30, 21, 0.12);
+}
+
+.headerPopoverWide {
+  min-width: min(92vw, 720px);
+}
+
+.popoverHeaderTools {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.popoverActionGroup {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  border: 1px solid color-mix(in oklab, var(--line) 84%, white);
+  border-radius: 14px;
+  background: rgba(255, 251, 244, 0.98);
+  overflow: hidden;
+  box-shadow: 0 1px 0 rgba(57, 41, 26, 0.04);
+}
+
+.popoverActionButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-right: 1px solid color-mix(in oklab, var(--line) 84%, white);
+  background: transparent;
+  color: color-mix(in oklab, var(--ink) 78%, var(--muted));
+  transition:
+    background-color 120ms ease,
+    color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.popoverActionButton:last-child {
+  border-right: 0;
+}
+
+.popoverActionButton:hover:not(:disabled) {
+  background: rgba(224, 241, 239, 0.54);
+  color: var(--accent-alt);
+  box-shadow: inset 0 0 0 1px rgba(34, 101, 110, 0.08);
+}
+
+.popoverActionButton:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.gridArea {
+  height: 72vh;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 16px 16px;
+  background:
+    linear-gradient(180deg, rgba(255, 252, 246, 0.94), rgba(250, 245, 236, 0.9)),
+    radial-gradient(circle at top right, rgba(34, 101, 110, 0.04), transparent 34%);
+}
+
+.gridViewport {
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid color-mix(in oklab, var(--line) 74%, white);
+  border-radius: 18px;
+  background: #fffdf9;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 10px 22px rgba(44, 30, 21, 0.04);
+}
+
+.gridViewport :global(.ag-root-wrapper),
+.gridViewport :global(.ag-root-wrapper-body) {
+  height: 100%;
+}
+
+.gridViewport :global(.ag-root-wrapper) {
+  border: 0 !important;
+  border-radius: 18px !important;
+  background: transparent !important;
+  overflow: hidden;
+}
+
+.gridViewport :global(.ag-header-cell),
+.gridViewport :global(.ag-cell) {
+  display: flex;
+  align-items: center;
+}
+
+.gridViewport :global(.ag-header) {
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 58%, white);
+}
+
+.gridViewport :global(.ag-header-cell),
+.gridViewport :global(.ag-header-group-cell) {
+  border-right: 0 !important;
+}
+
+.gridViewport :global(.ag-header-cell::after),
+.gridViewport :global(.ag-header-group-cell::after) {
+  display: none;
+}
+
+.gridViewport :global(.ag-header-group-cell) {
+  background: rgba(245, 236, 220, 0.58);
+  color: color-mix(in oklab, var(--ink) 92%, var(--muted));
+}
+
+.gridViewport :global(.ag-header-cell) {
+  background: rgba(252, 247, 239, 0.92);
+}
+
+.gridViewport :global(.ag-row) {
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 52%, white);
+}
+
+.gridViewport :global(.ag-row:last-child) {
+  border-bottom: 0;
+}
+
+.gridViewport :global(.ag-cell) {
+  border-right: 0 !important;
+}
+
+.gridViewport :global(.ag-cell-focus),
+.gridViewport :global(.ag-cell-range-selected),
+.gridViewport :global(.ag-cell-range-selected-1) {
+  outline: 2px solid var(--accent-alt) !important;
+  outline-offset: -2px;
+  box-shadow: none !important;
+}
+
+.gridViewport :global(.ag-cell-value),
+.gridViewport :global(.ag-header-cell-comp-wrapper),
+.gridViewport :global(.ag-header-group-cell-label) {
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+.columnPanel {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid color-mix(in oklab, var(--line) 82%, white);
+  background: rgba(255, 252, 246, 0.78);
+}
+
+.tableLayout {
+  gap: 0;
+}
+
+.columnPanelHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+}
+
+.columnPanelTitle,
+.detailTitle {
+  margin: 4px 0 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.35rem;
+}
+
+.columnRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px;
+  border: 1px solid color-mix(in oklab, var(--line) 84%, white);
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+.columnRow strong {
+  display: block;
+}
+
+.columnControls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.toggleLabel {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+.detailPane {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border-top: 1px solid color-mix(in oklab, var(--line) 82%, white);
+  background: linear-gradient(180deg, rgba(255, 250, 240, 0.96), rgba(248, 243, 234, 0.94));
+}
+
+.detailPaneHeader {
+  display: grid;
+  gap: 4px;
+}
+
+.detailStats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.detailStats div {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid color-mix(in oklab, var(--line) 84%, white);
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+.detailStats dt {
+  color: var(--muted);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.detailStats dd {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.gridLink {
+  color: var(--accent-alt);
+  font-weight: 700;
+}
+
+.gridLink:hover {
+  text-decoration: underline;
+}
+
+.emptyState {
+  border: 1px dashed var(--line);
+  border-radius: 20px;
+  padding: 22px;
+  background: rgba(255, 252, 247, 0.94);
+  color: var(--muted);
+}
+
+@media (max-width: 1240px) {
+  .header,
+  .tableHeaderControls,
+  .resultsTableHeader {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .header,
+  .resultsSection,
+  .columnPanel,
+  .detailPane {
+    padding: 14px;
+  }
+
+  .scoreGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .detailStats {
+    grid-template-columns: 1fr;
+  }
+
+  .gridArea {
+    height: 62vh;
+  }
+}

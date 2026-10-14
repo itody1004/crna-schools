@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+web/node_modules/
+web/.next/
+
+.playwright-cli/
+.pw-browsers/
+
+.env.local
+
+# 로컬 전용·민감 산출물 (GitHub에 올리지 않음)
+.env
+.env.*
+!.env.example
+*.egg-info/
+.serena/
+.local_inspect/
+data/migration/
+data/site_source_files/

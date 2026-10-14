@@ -1,0 +1,174 @@
+.shell {
+  display: grid;
+  gap: 16px;
+}
+
+.navRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background:
+    linear-gradient(135deg, rgba(255, 250, 240, 0.95), rgba(243, 234, 220, 0.9)),
+    radial-gradient(circle at top right, rgba(180, 71, 47, 0.12), transparent 36%);
+}
+
+.title {
+  margin: 4px 0 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1.02;
+}
+
+.copy {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.55;
+  max-width: 72ch;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid color-mix(in oklab, var(--accent) 28%, var(--line));
+  border-radius: 999px;
+  color: var(--accent);
+  background: rgba(255, 248, 242, 0.92);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+}
+
+.panel {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border: 1px dashed color-mix(in oklab, var(--accent) 20%, var(--line));
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(248, 244, 236, 0.92), rgba(255, 252, 247, 0.96));
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+}
+
+.panelHeader h2 {
+  margin: 4px 0 0;
+  font-family: var(--font-newsreader), serif;
+  font-size: 1.45rem;
+  line-height: 1.08;
+}
+
+.linkRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.list div {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+.list dt,
+.list dd {
+  margin: 0;
+}
+
+.list dt {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.list dd {
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.42;
+  font-weight: 600;
+}
+
+.noteSection {
+  display: grid;
+  gap: 10px;
+}
+
+.noteStack {
+  display: grid;
+  gap: 10px;
+}
+
+.noteCard {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid color-mix(in oklab, var(--line) 68%, white);
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+.noteCard dt,
+.noteCard dd {
+  margin: 0;
+}
+
+.noteCard dt {
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.noteCard dd {
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+@media (max-width: 860px) {
+  .hero,
+  .panelHeader {
+    flex-direction: column;
+  }
+
+  .linkRow {
+    justify-content: flex-start;
+  }
+
+  .list {
+    grid-template-columns: 1fr;
+  }
+}
