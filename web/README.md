@@ -5,10 +5,10 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 First, copy the shared env file and run the development server:
 
 ```bash
-cd /home/kun/apps/crna-schools
+cd .
 cp .env.example .env.local
 
-cd /home/kun/apps/crna-schools/web
+cd ./web
 npm run dev
 ```
 
